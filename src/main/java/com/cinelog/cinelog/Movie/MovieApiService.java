@@ -1,7 +1,7 @@
 package com.cinelog.cinelog.Movie;
 
-import com.cinelog.cinelog.Movie.dto.BoxOfficeMovieDto;
-import com.cinelog.cinelog.Movie.dto.BoxOfficeResponse;
+import com.cinelog.cinelog.Movie.dto.BoxOffice.BoxOfficeMovieDto;
+import com.cinelog.cinelog.Movie.dto.BoxOffice.BoxOfficeResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

@@ -1,6 +1,6 @@
 package com.cinelog.cinelog.Movie;
 
-import com.cinelog.cinelog.Movie.dto.BoxOfficeMovieDto;
+import com.cinelog.cinelog.Movie.dto.BoxOffice.BoxOfficeMovieDto;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

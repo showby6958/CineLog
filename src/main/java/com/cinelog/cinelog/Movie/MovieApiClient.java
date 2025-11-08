@@ -1,6 +1,6 @@
 package com.cinelog.cinelog.Movie;
 
-import com.cinelog.cinelog.Movie.dto.BoxOfficeResponse;
+import com.cinelog.cinelog.Movie.dto.BoxOffice.BoxOfficeResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
