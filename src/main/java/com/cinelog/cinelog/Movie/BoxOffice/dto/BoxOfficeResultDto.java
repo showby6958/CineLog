@@ -1,4 +1,4 @@
-package com.cinelog.cinelog.Movie.dto;
+package com.cinelog.cinelog.Movie.BoxOffice.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
