@@ -20,9 +20,11 @@ public class MovieApiService {
                 .getWeeklyBoxOfficeList()
                 .stream()
                 .map(movie -> new BoxOfficeMovieDto(
+                        movie.getMovieCd(),
                         movie.getMovieNm(),
                         movie.getOpenDt(),
-                        movie.getRank()
+                        movie.getRank(),
+                        movie.getAudiAcc()
                 )).toList();
     }
 }
