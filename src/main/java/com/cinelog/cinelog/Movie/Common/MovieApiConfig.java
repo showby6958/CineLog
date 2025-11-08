@@ -1,4 +1,4 @@
-package com.cinelog.cinelog.Movie;
+package com.cinelog.cinelog.Movie.Common;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
